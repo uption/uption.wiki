@@ -1,4 +1,3 @@
-# New release
 Creating a new Uption release is partly automated with CI pipeline. To start the automated release process, version number in `Cargo.toml` needs to be updated and a new version tag (eg. `v1.x.y`) needs to be created. After this, CI pipeline will automatically create a Github Release and build installation packages.
 
 ## Tasks after creating a release
