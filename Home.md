@@ -1,1 +1,2 @@
-Welcome to the uption wiki!
+# Contents
+[Release process](https://github.com/uption/uption/wiki/Release-process)
