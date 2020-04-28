@@ -1,1 +1,1 @@
-Uption wiki contains information for Uption developers.
+Uption wiki contains information only relevant for Uption developers.
