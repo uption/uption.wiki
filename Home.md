@@ -1,2 +1,1 @@
-## Contents
-[Release process](https://github.com/uption/uption/wiki/Release-process)
+Uption wiki contains information for Uption developers.
