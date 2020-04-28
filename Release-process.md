@@ -3,7 +3,7 @@ Creating a new Uption release is automated with Github Actions CI workflow. To s
 ## Tasks before creating a release
 
 - Update version number in `Cargo.toml`.
-- Update changelog entry in `CHANGELOG.md` for the new version.
+- Add a changelog entry in `CHANGELOG.md` for the new version.
 
 ## Tasks after creating a release
 
