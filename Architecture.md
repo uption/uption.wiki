@@ -1,0 +1,9 @@
+Uption has a concept of _collectors_ and _exporters_. Collectors generate metrics based on different tests and exporters export the generated data.
+
+## Collecting data
+
+Uption runs as a service and it has an internal scheduler that starts different collection jobs based on the configured interval. By design, only one collection job runs at a time so that different collection jobs would not intefere with each other.
+
+## Exporting data
+
+Data export starts as soon as new metrics become available from collectors. Internally Uption passes messages between collector scheduler and exporter scheduler. Exporter scheduler automatically retries to export a message if exporting fails, for example, because of a network error. Exponential backoff and jitter features are used to avoid network congestion.
