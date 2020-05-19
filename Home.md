@@ -1,1 +1,11 @@
 Uption is a tool to collect different metrics from network and export them to external location. Uption supports multiple different collectable metrics which can be configured for different needs. Uption also supports multiple different export methods and formats.
+
+## User documentation
+
+- [Architecture](https://github.com/uption/uption/wiki/Architecture)
+- [Collectors](https://github.com/uption/uption/wiki/Collectors)
+- [Exporters](https://github.com/uption/uption/wiki/Exporters)
+
+## Developer documentation
+
+- [Release process](https://github.com/uption/uption/wiki/Release-process)
