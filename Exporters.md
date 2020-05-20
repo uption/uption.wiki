@@ -8,4 +8,10 @@ Exports collected metrics to InfluxDB database using InfluxDB API. Currently, on
 
 ### Stdout
 
-TODO
+Stdout exporter prints the collected message to stdout. Currently, only one format is supported but a feature to allow configuring different formats is planned in a future release ([#72](https://github.com/uption/uption/issues/72)).
+
+Example message:
+```
+[2020-05-20T15:54:51.281101282+00:00, source=ping host=8.8.8.8 hostname=uption-local] latency=20.907
+[2020-05-20T15:54:51.452742003+00:00, source=http hostname=uption-local url=https://www.google.com/] latency=144 status_code=200
+```
