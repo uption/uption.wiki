@@ -4,6 +4,8 @@
 
 - [Architecture](https://github.com/uption/uption/wiki/Architecture)
 - [Collectors](https://github.com/uption/uption/wiki/Collectors)
+  - [HTTP](https://github.com/uption/uption/wiki/Collectors#http)
+  - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
 - [Exporters](https://github.com/uption/uption/wiki/Exporters)
 
 **Developer documentation**
