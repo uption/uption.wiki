@@ -8,7 +8,7 @@ Exports collected metrics to InfluxDB database using InfluxDB API. Currently, on
 
 ### Stdout
 
-Stdout exporter prints the collected message to stdout. Currently, only one format is supported but a feature to allow configuring different formats is planned in a future release ([#72](https://github.com/uption/uption/issues/72)).
+Stdout exporter prints the collected message to stdout. Currently, only one format is supported but a feature to allow configuring different formats is planned for a future release ([#72](https://github.com/uption/uption/issues/72)).
 
 Example message:
 ```
