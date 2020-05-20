@@ -1,4 +1,4 @@
-Uption configuration can be defined in multiple formats. Repository contains an [example configuration](https://github.com/uption/uption/blob/master/uption.toml) in TOML format. Other supported formats are JSON, TOML, YAML, HJSON and INI.
+Uption configuration can be defined in multiple formats. Repository contains an [example configuration](https://github.com/uption/uption/blob/master/uption.toml) in TOML format. Other supported formats are JSON, YAML, HJSON and INI.
 
 # Section: general
 
