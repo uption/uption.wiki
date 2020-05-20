@@ -3,6 +3,7 @@
 **User documentation**
 
 - [Architecture](https://github.com/uption/uption/wiki/Architecture)
+- [Configuration](https://github.com/uption/uption/wiki/Configuration)
 - [Collectors](https://github.com/uption/uption/wiki/Collectors)
   - [HTTP](https://github.com/uption/uption/wiki/Collectors#http)
   - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
