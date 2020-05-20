@@ -2,8 +2,21 @@ Currently available collectors are listed here and planned collectors are listed
 
 ## HTTP
 
-TODO
+HTTP collector sends HEAD request to the configured URL and records time to complete the request.
+
+**Tags**:
+- `url`: Target URL.
+
+**Metrics**:
+- `latency`: HTTP request latency in milliseconds.
+- `status_code`: HTTP status code of the returned response.
 
 ## Ping
 
-TODO
+Ping collector sends ICMP echo message to the configured host or IP-address and records the round trip time (RTT). This collector uses `ping` utility of the host operating system. Only `iputils-ping` is guaranteed to work. 
+
+**Tags**:
+- `host`: Target host or IP-address.
+
+**Metrics**:
+- `latency`: ICMP echo message round trip time in milliseconds.
