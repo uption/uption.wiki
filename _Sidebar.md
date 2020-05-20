@@ -7,6 +7,8 @@
   - [HTTP](https://github.com/uption/uption/wiki/Collectors#http)
   - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
 - [Exporters](https://github.com/uption/uption/wiki/Exporters)
+  - [InfluxDB](https://github.com/uption/uption/wiki/Exporters#influxdb)
+  - [Stdout](https://github.com/uption/uption/wiki/Exporters#stdout)
 
 **Developer documentation**
 
