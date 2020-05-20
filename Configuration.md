@@ -1,5 +1,5 @@
 
-## Section: general
+# Section: general
 
 **hostname**
 
@@ -8,7 +8,7 @@
 - Description: Hostname that will be added as a tag to the exported messages.
 
 
-## Section: logging
+# Section: logging
 
 **level**
 
@@ -30,13 +30,98 @@
 - Example: `"/var/log/uption.log"`
 - Description: If defined, logs will be appended to the given file path.
 
+# Section: collectors
 
-## collectors
+**interval**
 
-### ping
+- Type: integer
+- Required: true
+- Description: Collector execution interval in seconds. This value defines how often collector jobs are executed.
 
-### http
+## Subsection: ping
 
-## exporters
+**enabled**
 
-### influxdb
+- Type: boolean
+- Required: true
+- Description: Defines if this collector is enabled.
+
+**timeout**
+
+- Type: integer
+- Required: false
+- Default: 30
+- Description: Timeout in seconds. Collection fails if no ICMP echo response is received before the timeout is exceeded.
+
+**hosts**
+
+- Type: list[string]
+- Required: true (if collector is enabled)
+- Example (TOML): `["example.com", "8.8.8.8"]`
+- Description: A list of target hosts or IP-addresses for ping collector.
+
+
+## Subsection: http
+
+**enabled**
+
+- Type: boolean
+- Required: true
+- Description: Defines if this collector is enabled.
+
+**timeout**
+
+- Type: integer
+- Required: false
+- Default: 30
+- Description: Timeout in seconds. Collection fails if no response is received to the HTTP request before the timeout is exceeded.
+
+**urls**
+
+- Type: list[string]
+- Required: true (if collector is enabled)
+- Example (TOML): `["http://example.com/", "https://www.google.com/"]`
+- Description: A list of target URLs for HTTP collector. The values need to be valid HTTP/S URLs.
+
+# Section: exporters
+
+**exporter**
+
+- Type: string
+- Required: true
+- Example: `"stdout"`, `"influxdb"`
+- Description: Defines the used exporter. Only one exporter can be active at a time.
+
+## Subsection: influxdb
+
+**url**
+
+- Type: string
+- Required: true
+- Example: `"https://eu-central-1-1.aws.cloud2.influxdata.com"`
+- Description: InfluxDB API base URL.
+
+**bucket**
+
+- Type: string
+- Required: true
+- Description: InfluxDB target bucket.
+
+**organization**
+
+- Type: string
+- Required: true
+- Description: InfluxDB target organization.
+
+**token**
+
+- Type: string
+- Required: true
+- Description: InfluxDB authentication token.
+
+**timeout**
+
+- Type: integer
+- Required: false
+- Default: 30
+- Description: Request timeout in seconds. Exporting fails if no response is received from the InfluxDB server before the timeout is exceeded.
