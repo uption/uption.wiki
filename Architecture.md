@@ -14,6 +14,6 @@ Exported messages contain the following information:
 
 - **Timestamp**: Time when the data was collected.
 - **Source**: This indicates which collector created the message. For example, `http` or `ping`.
-- **Tags**: Tags are additional metadata to appended to the message. For example, ping collector adds the target host or IP-address as a tag.
+- **Tags**: Tags are additional metadata to appended to the message. For example, ping collector adds the target host or IP-address as a tag. `hostname` tag is automatically added to all messages.
 - **Metrics**: Collected metrics. For example, HTTP collector adds latency and status code metrics to the message.
 
