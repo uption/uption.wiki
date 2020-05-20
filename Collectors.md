@@ -1,5 +1,7 @@
 Currently available collectors are listed here and planned collectors are listed in [issues](https://github.com/uption/uption/issues?q=is%3Aopen+is%3Aissue+label%3A%22Category%3A+Collector%22). Please open a new issue if you can not find a suitable collector for your needs.
 
+Many collectors support configuring settings like timeouts and test targets. See all the supported settings from [configuration](https://github.com/uption/uption/wiki/Configuration) page.
+
 ## HTTP
 
 HTTP collector sends HEAD request to the configured URL and records time to complete the request.
