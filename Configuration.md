@@ -1,3 +1,4 @@
+Uption configuration can be defined in multiple formats. Repository contains an [example configuration](https://github.com/uption/uption/blob/master/uption.toml) in TOML format. Other supported formats are JSON, TOML, YAML, HJSON and INI.
 
 # Section: general
 
@@ -56,7 +57,7 @@
 **hosts**
 
 - Type: list[string]
-- Required: true (if collector is enabled)
+- Required: true
 - Example (TOML): `["example.com", "8.8.8.8"]`
 - Description: A list of target hosts or IP-addresses for ping collector.
 
@@ -79,7 +80,7 @@
 **urls**
 
 - Type: list[string]
-- Required: true (if collector is enabled)
+- Required: true
 - Example (TOML): `["http://example.com/", "https://www.google.com/"]`
 - Description: A list of target URLs for HTTP collector. The values need to be valid HTTP/S URLs.
 
