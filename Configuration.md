@@ -1,6 +1,27 @@
+# Configuration file
+
 Uption configuration can be defined in multiple formats. Repository contains an [example configuration](https://github.com/uption/uption/blob/master/uption.toml) in TOML format. Other supported formats are JSON, YAML, HJSON and INI.
 
-# Section: general
+Configuration file name should be `uption` appended with file extension of on of the supported file formats. For example, `uption.toml` or `uption.json`. Configuration file can be loaded from two locations:
+
+1. From `/etc/uption/` if the folder exists.
+2. Otherwise current folder is used.
+
+It is also possible to define testing configuration file in the current folder. This file is not mandatory and it is mainly useful when developing Uption. Filename for the testing configuration is `uption.local.toml`. Testing configuration is loaded after the main configuration file so it can be used to override configuration values.
+
+# Environment variables
+
+All configuration options can be set also using environment variables. Environment variables have a higher precedence than the options in configuration file, so they can be used to override configuration values. Environment variable names need to be prefixed with `UPTION` and underscore is used as a separator for different sections. For example:
+
+``` sh
+UPTION_GENERAL_HOSTNAME=uption-1
+UPTION_LOGGING_LEVEL=info
+UPTION_COLLECTORS_PING_ENABLED=false
+```
+
+# Configuration options
+
+## Section: general
 
 **hostname**
 
@@ -9,7 +30,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Description: Hostname that will be added as a tag to the exported messages.
 
 
-# Section: logging
+## Section: logging
 
 **level**
 
@@ -31,7 +52,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Example: `"/var/log/uption.log"`
 - Description: If defined, logs will be appended to the given file path.
 
-# Section: collectors
+## Section: collectors
 
 **interval**
 
@@ -39,7 +60,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Required: true
 - Description: Collector execution interval in seconds. This value defines how often collector jobs are executed.
 
-## Subsection: ping
+### Subsection: ping
 
 **enabled**
 
@@ -62,7 +83,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Description: A list of target hosts or IP-addresses for ping collector.
 
 
-## Subsection: http
+### Subsection: http
 
 **enabled**
 
@@ -84,7 +105,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Example (TOML): `["http://example.com/", "https://www.google.com/"]`
 - Description: A list of target URLs for HTTP collector. The values need to be valid HTTP/S URLs.
 
-# Section: exporters
+## Section: exporters
 
 **exporter**
 
@@ -93,7 +114,7 @@ Uption configuration can be defined in multiple formats. Repository contains an 
 - Example: `"stdout"`, `"influxdb"`
 - Description: Defines the used exporter. Only one exporter can be active at a time.
 
-## Subsection: influxdb
+### Subsection: influxdb
 
 **url**
 
