@@ -13,7 +13,7 @@ It is also possible to define testing configuration file in the current folder. 
 
 All configuration options can be set also using environment variables. Environment variables have a higher precedence than the options in configuration file, so they can be used to override configuration values. Environment variable names need to be prefixed with `UPTION` and underscore is used as a separator for different sections. For example:
 
-``` sh
+```
 UPTION_GENERAL_HOSTNAME=uption-1
 UPTION_LOGGING_LEVEL=info
 UPTION_COLLECTORS_PING_ENABLED=false
