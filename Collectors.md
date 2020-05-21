@@ -4,7 +4,7 @@ Many collectors support configuring settings like timeouts and test targets. See
 
 ## HTTP
 
-HTTP collector sends HEAD request to the configured URL and records time to complete the request.
+HTTP collector sends HEAD request to the configured URL and records time it took to complete the request.
 
 **Tags**:
 - `url`: Target URL.
