@@ -15,7 +15,7 @@ HTTP collector sends a HEAD request to the configured URL and records time it to
 
 ## Ping
 
-Ping collector sends ICMP echo message to the configured host or IP-address and records the round trip time (RTT). This collector uses `ping` utility of the host operating system. Only `iputils-ping` is guaranteed to work. 
+Ping collector sends an ICMP echo message to the configured host or IP-address and records the round trip time (RTT). This collector uses `ping` utility of the host operating system. Only `iputils-ping` is guaranteed to work. 
 
 **Tags**:
 - `host`: Target host or IP-address.
