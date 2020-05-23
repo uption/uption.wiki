@@ -116,6 +116,14 @@ UPTION_COLLECTORS_PING_ENABLED=false
 
 ### Subsection: influxdb
 
+**version**
+
+- Type: string
+- Required: false
+- Default: `"v2"`
+- Example: `"v1"`, `"v2"`
+- Description: InfluxDB API version.
+
 **url**
 
 - Type: string
@@ -126,20 +134,38 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **bucket**
 
 - Type: string
-- Required: true
-- Description: InfluxDB target bucket.
+- Required: true (for API v2)
+- Description: InfluxDB v2 target bucket.
 
 **organization**
 
 - Type: string
-- Required: true
-- Description: InfluxDB target organization.
+- Required: true (for API v2)
+- Description: InfluxDB v2 target organization.
 
 **token**
 
 - Type: string
-- Required: true
-- Description: InfluxDB authentication token.
+- Required: true (for API v2)
+- Description: InfluxDB v2 authentication token.
+
+**database**
+
+- Type: string
+- Required: true (for API v1)
+- Description: InfluxDB v1 target database.
+
+**username**
+
+- Type: string
+- Required: true (for API v1)
+- Description: InfluxDB v1 username for Basic Authentication.
+
+**token**
+
+- Type: string
+- Required: true (for API v1)
+- Description: InfluxDB v1 password for Basic Authentication.
 
 **timeout**
 
