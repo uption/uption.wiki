@@ -4,7 +4,7 @@ Many exporters support configuring settings like timeouts and credentials. See a
 
 ### InfluxDB
 
-Exports collected metrics to InfluxDB database using InfluxDB API. Exporter supports InfluxDB API v1 and v2.
+Exports collected metrics to InfluxDB database using InfluxDB API. Exporter supports InfluxDB API v1 and v2. Supported authentication method for v1 API is Basic Authentication and token authentication for v2 API.
 
 ### Stdout
 
