@@ -9,6 +9,7 @@
   - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
 - [Exporters](https://github.com/uption/uption/wiki/Exporters)
   - [InfluxDB](https://github.com/uption/uption/wiki/Exporters#influxdb)
+  - [Logger](https://github.com/uption/uption/wiki/Exporters#logger)
   - [Stdout](https://github.com/uption/uption/wiki/Exporters#stdout)
 
 **Developer documentation**
