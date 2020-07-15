@@ -2,6 +2,17 @@ Currently available collectors are listed here and planned collectors are listed
 
 Many collectors support configuring settings like timeouts and test targets. See all the supported settings from [configuration](https://github.com/uption/uption/wiki/Configuration) page.
 
+## DNS
+
+DNS collector makes a DNS query (A record) to a hostname and records the time to finish the query. Multiple destination DNS servers can be configured.
+
+**Tags**:
+- `dns_server`: DNS server used to complete the query.
+- `host`: Target host or IP-address.
+
+**Metrics**:
+- `latency`: DNS query latency in milliseconds.
+
 ## HTTP
 
 HTTP collector sends a HEAD request to the configured URL and records time it took to complete the request.
