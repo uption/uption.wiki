@@ -5,6 +5,7 @@
 - [Architecture](https://github.com/uption/uption/wiki/Architecture)
 - [Configuration](https://github.com/uption/uption/wiki/Configuration)
 - [Collectors](https://github.com/uption/uption/wiki/Collectors)
+  - [DNS](https://github.com/uption/uption/wiki/Collectors#dns)
   - [HTTP](https://github.com/uption/uption/wiki/Collectors#http)
   - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
 - [Exporters](https://github.com/uption/uption/wiki/Exporters)
