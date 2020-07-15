@@ -60,7 +60,7 @@ UPTION_COLLECTORS_PING_ENABLED=false
 - Required: true
 - Description: Collector execution interval in seconds. This value defines how often collector jobs are executed.
 
-### Subsection: ping
+### Subsection: dns
 
 **enabled**
 
@@ -73,15 +73,21 @@ UPTION_COLLECTORS_PING_ENABLED=false
 - Type: integer
 - Required: false
 - Default: 30
-- Description: Timeout in seconds. Collection fails if no ICMP echo response is received before the timeout is exceeded.
+- Description: Timeout in seconds. Collection fails if a response to the sent DNS query is not received before the timeout is exceeded.
+
+**dns_servers**
+
+- Type: list[string]
+- Required: true
+- Example (TOML): `["1.1.1.1", "8.8.8.8"]`
+- Description: A list of DNS-server IP-addresses.
 
 **hosts**
 
 - Type: list[string]
 - Required: true
 - Example (TOML): `["example.com", "8.8.8.8"]`
-- Description: A list of target hosts or IP-addresses for ping collector.
-
+- Description: A list of target hosts or IP-addresses for DNS collector.
 
 ### Subsection: http
 
@@ -104,6 +110,29 @@ UPTION_COLLECTORS_PING_ENABLED=false
 - Required: true
 - Example (TOML): `["http://example.com/", "https://www.google.com/"]`
 - Description: A list of target URLs for HTTP collector. The values need to be valid HTTP/S URLs.
+
+### Subsection: ping
+
+**enabled**
+
+- Type: boolean
+- Required: true
+- Description: Defines if this collector is enabled.
+
+**timeout**
+
+- Type: integer
+- Required: false
+- Default: 30
+- Description: Timeout in seconds. Collection fails if no ICMP echo response is received before the timeout is exceeded.
+
+**hosts**
+
+- Type: list[string]
+- Required: true
+- Example (TOML): `["example.com", "8.8.8.8"]`
+- Description: A list of target hosts or IP-addresses for ping collector.
+
 
 ## Section: exporters
 
