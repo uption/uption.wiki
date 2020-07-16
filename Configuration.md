@@ -26,7 +26,7 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **hostname**
 
 - Type: string
-- Required: true
+- Default: system hostname
 - Description: Hostname that will be added as a tag to the exported messages.
 
 
@@ -35,14 +35,14 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **level**
 
 - Type: string
-- Required: true
+- Default: `"info"`
 - Example: `"off"`, `"error"`, `"warn"`, `"info"`, `"debug"`, `"trace"`
 - Description: Logging level. Log messages below this level will not be logged.
 
 **enable_stdout**
 
 - Type: boolean
-- Required: true
+- Default: true
 - Description: If set to false, log messages will not be sent to stdout.
 
 **log_file**
@@ -57,7 +57,7 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **interval**
 
 - Type: integer
-- Required: true
+- Default: 300 (5 minutes)
 - Description: Collector execution interval in seconds. This value defines how often collector jobs are executed.
 
 ### Subsection: dns
@@ -65,27 +65,26 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **enabled**
 
 - Type: boolean
-- Required: true
+- Default: false
 - Description: Defines if this collector is enabled.
 
 **timeout**
 
 - Type: integer
-- Required: false
 - Default: 30
 - Description: Timeout in seconds. Collection fails if a response to the sent DNS query is not received before the timeout is exceeded.
 
 **dns_servers**
 
 - Type: list[string]
-- Required: true
+- Required: true (if collector is enabled)
 - Example (TOML): `["1.1.1.1", "8.8.8.8"]`
 - Description: A list of DNS-server IP-addresses.
 
 **hosts**
 
 - Type: list[string]
-- Required: true
+- Required: true (if collector is enabled)
 - Example (TOML): `["example.com", "8.8.8.8"]`
 - Description: A list of target hosts or IP-addresses for DNS collector.
 
@@ -94,20 +93,19 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **enabled**
 
 - Type: boolean
-- Required: true
+- Default: false
 - Description: Defines if this collector is enabled.
 
 **timeout**
 
 - Type: integer
-- Required: false
 - Default: 30
 - Description: Timeout in seconds. Collection fails if no response is received to the HTTP request before the timeout is exceeded.
 
 **urls**
 
 - Type: list[string]
-- Required: true
+- Required: true (if collector is enabled)
 - Example (TOML): `["http://example.com/", "https://www.google.com/"]`
 - Description: A list of target URLs for HTTP collector. The values need to be valid HTTP/S URLs.
 
@@ -116,20 +114,19 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **enabled**
 
 - Type: boolean
-- Required: true
+- Default: false
 - Description: Defines if this collector is enabled.
 
 **timeout**
 
 - Type: integer
-- Required: false
 - Default: 30
 - Description: Timeout in seconds. Collection fails if no ICMP echo response is received before the timeout is exceeded.
 
 **hosts**
 
 - Type: list[string]
-- Required: true
+- Required: true (if collector is enabled)
 - Example (TOML): `["example.com", "8.8.8.8"]`
 - Description: A list of target hosts or IP-addresses for ping collector.
 
@@ -139,8 +136,8 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **exporter**
 
 - Type: string
-- Required: true
-- Example: `"stdout"`, `"influxdb"`
+- Default: `"stdout"`
+- Example: `"stdout"`, `"influxdb"`, `"logger"`
 - Description: Defines the used exporter. Only one exporter can be active at a time.
 
 ### Subsection: influxdb
@@ -148,7 +145,6 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **version**
 
 - Type: string
-- Required: false
 - Default: `"v2"`
 - Example: `"v1"`, `"v2"`
 - Description: InfluxDB API version.
@@ -156,7 +152,7 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **url**
 
 - Type: string
-- Required: true
+- Required: true (if exporter is enabled)
 - Example: `"https://eu-central-1-1.aws.cloud2.influxdata.com"`
 - Description: InfluxDB API base URL.
 
@@ -199,6 +195,5 @@ UPTION_COLLECTORS_PING_ENABLED=false
 **timeout**
 
 - Type: integer
-- Required: false
 - Default: 30
 - Description: Request timeout in seconds. Exporting fails if no response is received from the InfluxDB server before the timeout is exceeded.
