@@ -130,6 +130,13 @@ UPTION_COLLECTORS_PING_ENABLED=false
 - Example (TOML): `["example.com", "8.8.8.8"]`
 - Description: A list of target hosts or IP-addresses for ping collector.
 
+### Subsection: wireless
+
+**enabled**
+
+- Type: boolean
+- Default: false
+- Description: Defines if this collector is enabled.
 
 ## Section: exporters
 
