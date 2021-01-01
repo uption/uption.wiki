@@ -10,6 +10,7 @@ You can find Uption installation instructions from [README file](https://github.
   - [DNS](https://github.com/uption/uption/wiki/Collectors#dns)
   - [HTTP](https://github.com/uption/uption/wiki/Collectors#http)
   - [Ping](https://github.com/uption/uption/wiki/Collectors#ping)
+  - [Wireless](https://github.com/uption/uption/wiki/Collectors#wireless)
 - [Exporters](https://github.com/uption/uption/wiki/Exporters)
   - [InfluxDB](https://github.com/uption/uption/wiki/Exporters#influxdb)
   - [Logger](https://github.com/uption/uption/wiki/Exporters#logger)
